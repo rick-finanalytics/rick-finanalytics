@@ -8,7 +8,7 @@ Email Me 👉 ✉️ **jenarick7@gmail.com** For Collaboration, Projects, or Net
 - 👯 **I’m looking to collaborate on:** Open-source financial data analytics tool developments, data modeling simulations, or risk forecasting frameworks.
 - 💬 **Ask me about:** Power BI (DAX), SQL optimization, Python automation, and statistical diagnostics.
 - 📫 **How to reach me:** [linkedin.com/in/ricksundarjena](https://linkedin.com/in/ricksundarjena)
-- 😄 **Pronouns:** Rick
+- 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** I love chess strategy and applying analytical pattern-thinking to move mechanics.
 
 ---
