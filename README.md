@@ -1,56 +1,24 @@
-# 💫 Hi 👋, I'm Rick Sundar Jena
-**A passionate Business Analyst || Data Analytics Specialist || MSc Economics Graduate from India**
+# 💫 About Me:
+# 👋 Hi, I'm Rick Sundar Jena<br><br>### Finance × Analytics | Financial Modeling | Risk Analytics | Business Intelligence<br><br>MSc Economics graduate with a focus on **financial analytics, quantitative research, risk analysis, and data-driven decision making**.<br><br>I enjoy turning financial and economic data into models, dashboards, and analytical frameworks that answer practical business questions.<br><br>📍 India<br>📧 **[jenarick7@gmail.com](mailto:jenarick7@gmail.com)**<br>🔗 **[LinkedIn](https://linkedin.com/in/ricksundarjena)**<br><br>---<br><br>## 🎯 What I Work On<br><br>* 💰 **Financial Modeling & Valuation**<br>* 📊 **Business Intelligence & Financial Analytics**<br>* 🏦 **Credit & Portfolio Risk Analytics**<br>* 📈 **Forecasting & Scenario Analysis**<br>* 📐 **Econometrics & Quantitative Research**<br>* ⚡ **Project Finance & Infrastructure Analysis**<br><br>---<br><br>## 🚀 Featured Projects<br><br>### ☀️ 50 MW Solar Farm — Project Finance Model<br><br>**Excel-based project finance model** for a hypothetical 50 MW utility-scale solar power project.<br><br>**Built to evaluate:**<br><br>* Project sources & uses<br>* Construction and operating assumptions<br>* Revenue and operating cost projections<br>* Debt sizing and repayment<br>* Debt Service Coverage Ratio (DSCR)<br>* Debt Service Reserve Account (DSRA)<br>* Working capital requirements<br>* Project cash flows<br>* Equity returns<br>* Project IRR / Equity IRR<br>* Sensitivity and scenario analysis<br><br>**Focus:** Project finance | Infrastructure | Debt structuring | Financial modeling<br><br>---<br><br>### 🏦 Retail Lending Analytics — ICICI Bank<br><br>Developed an end-to-end **Power BI analytics solution** during my internship with the Data Science & Analytics Group.<br><br>**Portfolio:** 100,000+ retail lending records<br><br>**Key components:**<br><br>* 50+ DAX-driven KPIs covering profitability and credit performance<br>* PBT%, IRR, bad-rate and NPA analysis<br>* Sourcing-quality analytics across multiple customer and sourcing dimensions<br>* ETS-based profitability forecasting<br>* What-If scenario analysis for sourcing decisions<br>* Portfolio segmentation and risk monitoring<br><br>**Focus:** Credit analytics | Portfolio profitability | Power BI | DAX | Forecasting<br><br>---<br><br>### 📉 Expected Credit Loss — Portfolio Risk Analytics<br><br>Built analytical workflows for **credit-risk and expected-loss analysis**, including:<br><br>* Data validation across 100,000+ records<br>* Borrower segmentation across risk grades<br>* SQL-based reporting and aggregation<br>* Portfolio-level risk analysis<br>* Validation of simulated ECL outputs<br><br>**Focus:** Credit risk | ECL | SQL | Portfolio analytics<br><br>---<br><br>### 📐 Quantitative Research — Gravity Model & Panel Data<br><br>Empirical analysis of **23,770 bilateral observations covering 2000–2022**.<br><br>Applied:<br><br>* Panel-data regression<br>* Multicollinearity diagnostics<br>* Stationarity testing<br>* Cross-sectional variance diagnostics<br>* Data cleaning and validation<br>* R-based statistical analysis<br><br>**Focus:** Econometrics | Trade economics | Quantitative research | R<br><br>---<br><br>### 🏗️ Public Infrastructure & Economic Expansion in India<br><br>25-year empirical analysis of the relationship between **public infrastructure spending and economic growth in India (1998–2023)**.<br><br>**Methods:** Python, pandas, statsmodels, OLS regression, Breusch–Pagan test, VIF analysis.<br><br>The analysis examined implementation lags, fiscal crowding-out, and the relationship between infrastructure investment and short-run economic performance.<br><br>---<br><br>## 🛠️ Technical Toolkit<br><br>### Financial & Quantitative<br><br>`Financial Modeling` `Valuation` `Credit Risk` `Portfolio Analytics` `Forecasting` `Econometrics` `Statistical Analysis` `Scenario Analysis`<br><br>### Data & Analytics<br><br>`SQL` `Power BI` `DAX` `Advanced Excel` `Python` `R` `Tableau`<br><br>### Python / Quantitative Stack<br><br>`pandas` `NumPy` `statsmodels` `Matplotlib`<br><br>### Business Intelligence<br><br>`Dashboard Development` `KPI Design` `Data Validation` `Reporting Automation` `What-If Analysis`<br><br>---<br><br>## 💼 Experience<br><br>### ICICI Bank — Data Science & Analytics Group<br><br>**Retail Lending Analytics Intern**<br><br>Worked on portfolio-level analytics covering profitability, sourcing quality, forecasting, and credit-risk indicators.<br><br>Key work included:<br><br>* Power BI dashboard development<br>* DAX-based KPI engineering<br>* Portfolio segmentation<br>* What-If scenario modeling<br>* ETS forecasting<br>* Credit-risk analytics<br><br>### Centre for WTO Studies, IIFT<br><br>**Research Intern**<br><br>Worked on research related to **trade, industrial policy, and economic development**, including analysis of India's Production Linked Incentive (PLI) Scheme.<br><br>---<br><br>## 🎓 Education<br><br>**MSc Economics**<br>Dr. B.R. Ambedkar School of Economics University, Bengaluru<br><br>**BA (Hons.) Economics**<br>PGDAV College, University of Delhi<br><br>---<br><br>## 📚 Currently Learning<br><br>* Project Finance & Infrastructure Modeling<br>* Equity Research & Financial Statement Analysis<br>* NISM Series XV — Research Analyst<br>* Advanced financial modeling<br>* Data-driven risk analytics<br><br>---<br><br>## 📊 GitHub Activity<br><br><p align="center"><br>  <img src="https://github-readme-stats.vercel.app/api?username=rick-finanalytics&show_icons=true&theme=dark&hide_border=true&rank_icon=github" height="165"/><br>  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rick-finanalytics&layout=compact&theme=dark&hide_border=true" height="165"/><br></p><br><br>---<br><br>## 🤝 Let's Connect<br><br>I'm interested in opportunities and projects across:<br><br>**Financial Analytics · Credit Risk · Investment Research · Valuation · Project Finance · Business Intelligence · Quantitative Research**<br><br>📧 **[jenarick7@gmail.com](mailto:jenarick7@gmail.com)**<br><br>🔗 **[LinkedIn](https://linkedin.com/in/ricksundarjena)**<br><br>---<br><br><p align="center"><br>  <i>Building models that turn data into decisions.</i><br></p><br>
 
-Email Me 👉 ✉️ **jenarick7@gmail.com** For Collaboration, Projects, or Networking. 😊😊
-
-- 🔭 **I’m currently working on:** Building end-to-end automated BI reporting pipelines and predictive analytics architectures.
-- 🌱 **I’m currently learning:** Cloud data warehousing concepts (Snowflake) and expanding advanced pipeline optimization methodologies.
-- 👯 **I’m looking to collaborate on:** Open-source financial data analytics tool developments, data modeling simulations, or risk forecasting frameworks.
-- 💬 **Ask me about:** Power BI (DAX), SQL optimization, Python automation, and statistical diagnostics.
-- 📫 **How to reach me:** [linkedin.com/in/ricksundarjena](https://linkedin.com/in/ricksundarjena)
-- 😄 **Pronouns:** He/Him
-- ⚡ **Fun fact:** I love chess strategy and applying analytical pattern-thinking to move mechanics.
-
----
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=rick-finanalytics&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
----
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=mysql&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) ![PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
-
----
-
-# 🚀 Core Analytics Projects & Practical Impact:
-
-### 🏦 Business Intelligence Pipeline Engineering (ICICI Bank — DSAG)
-- Designed and deployed an end-to-end interactive reporting framework titled **"Sourcing Quality Interactive Dashboard Preparation - Retail"** across corporate databases tracking **100,000+ active asset accounts**.
-- Programmed complex **DAX logic and automated spreadsheet models** to track Profit Before Tax (PBT) and multi-quarter performance KPIs across the Last 4 Quarters (L4Q).
-- Built predictive trend forecasting engines using **Exponential Triple Smoothing (ETS)** and constructed parameter-driven **What-If simulation engines** to standardize risk sensitivity checks.
-
-### 📉 Expected Credit Loss (ECL) Portfolio Risk Analytics
-- Constructed a data validation pipeline covering **100,000 active records** to audit a **₹418.9M database** and verify a **₹53.7M simulation engine**.
-- Segmented borrower distributions across **7 distinct risk grades** utilizing optimized SQL reporting queries.
-
-### 📐 Quantitative Market Diagnostics & Gravity Modeling
-- Managed data cleaning and validation protocols for an empirical tracking framework analyzing **23,770 bilateral observations** (2000–2022).
-- Executed panel data regressions in R with strict diagnostics for multicollinearity, stationarity, and cross-sectional variance.
-
----
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rick-finanalytics&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)<br>
-![](https://github-readme-stats.vercel.app/api?username=rick-finanalytics&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=rick-finanalytics&theme=dark&hide_border=false)
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ricksundarjena)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ricksundarjena) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jenarick7@gmail.com) 
+
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=rick-finanalytics&theme=default_repocard&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=rick-finanalytics&theme=default_repocard&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=rick-finanalytics&theme=default_repocard&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=rick-finanalytics&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+---
+[![](https://komarev.com/ghpvc/?username=rick-finanalytics&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
